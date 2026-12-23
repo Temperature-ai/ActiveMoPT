@@ -1,8 +1,41 @@
-# ActiveMoPT
+<p align="center"><strong>ICLR 2027</strong></p>
 
-Official implementation of **Towards Active Cross-View Object Geo-Localization (ICLR 2027)** [Paper](https://arxiv.org/abs/2609.19662).
+<h1 align="center">ActiveMoPT</h1>
 
-[中文说明](README_zh.md) · [Dataset format](DATA.md) · [Training details](training/README.md)
+<h3 align="center">Towards Active Cross-View Object Geo-Localization</h3>
+
+<p align="center">
+  <a href="mailto:yaoshunyu306@gmail.com">Shunyu Yao</a><sup>*</sup> &nbsp;·&nbsp;
+  <a href="mailto:zhangxh2023@zju.edu.cn">Xiaohan Zhang</a><sup>*,†</sup> &nbsp;·&nbsp;
+  Zhuoran Yang &nbsp;·&nbsp; Haoqi Lai<br>
+  Qi Ming &nbsp;·&nbsp; Xiaoxi Hu &nbsp;·&nbsp; Hui-Liang Shen &nbsp;·&nbsp;
+  <a href="mailto:cao_siyuan@zju.edu.cn">Si-Yuan Cao</a><sup>‡</sup>
+</p>
+
+<p align="center">
+  Zhejiang University &nbsp;·&nbsp; Beijing University of Technology &nbsp;·&nbsp; Tsinghua University
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2609.19662"><img src="docs/figures/badge-arxiv.svg" alt="arXiv" height="32"></a>
+  <a href="https://github.com/Temperature-ai/ActiveMoPT"><img src="docs/figures/badge-code.svg" alt="Code" height="32"></a>
+  <a href="https://drive.google.com/drive/folders/1BGt-wQPR_OsY0eUjCqDDrU5_-OTbqI4L?usp=sharing"><img src="docs/figures/badge-dataset.svg" alt="Dataset" height="32"></a>
+  <a href="#citation"><img src="docs/figures/badge-bibtex.svg" alt="BibTeX" height="32"></a>
+</p>
+
+<p align="center">
+  <sub><sup>*</sup> Equal contribution &nbsp;·&nbsp; <sup>†</sup> Project lead &nbsp;·&nbsp; <sup>‡</sup> Corresponding author</sub>
+</p>
+
+<p align="center">
+  <a href="README_zh.md">中文说明</a> &nbsp;·&nbsp; <a href="DATA.md">Dataset format</a> &nbsp;·&nbsp; <a href="training/README.md">Training details</a>
+</p>
+
+<p align="center">
+  <img src="docs/figures/teaser.png" alt="ActiveGeo: sequential viewpoint acquisition and satellite-image object localization" width="100%">
+</p>
+
+<p align="center"><em>Acquire informative views, decide when to stop, and localize the prompted object in the satellite image.</em></p>
 
 ## 1. Installation
 
@@ -34,13 +67,12 @@ The versions used in our experiments are listed below.
 
 ## 2. Data and weights
 
-[Google Drive downloads (placeholder)](https://drive.google.com/drive/folders/REPLACE_WITH_RELEASE_FOLDER_ID).
-We are currently uploading the datasets to Google Drive and expect to complete the upload by the end of this week. The download links will be updated in the repository as soon as they are ready.
+Download the ActiveGeo-858 annotations and `init.pth` from [Google Drive](https://drive.google.com/drive/folders/1BGt-wQPR_OsY0eUjCqDDrU5_-OTbqI4L?usp=sharing).
 
-Prepare the following resources from the download folder:
+Prepare the following resources:
 
 - **MoP-UAV:** the dataset directory containing `train_MoP.npy`, `test_MoP.npy`, and the corresponding images.
-- **ActiveGeo-858:** extract `ActiveGeo-858-v1.0-annotations.zip`, then restore its images according to the dataset README using the GeoText-1652 image archive.
+- **ActiveGeo-858:** download the annotation files and restoration script from the release folder, then restore the images according to the dataset README using the GeoText-1652 image archive.
 - **Initialization checkpoint:** `init.pth`; verify it using `checkpoints/SHA256SUMS.txt`.
 - **Pre-trained backbones:** a DINOv2-Base model directory and `ViT-L-14.pt` for OpenAI CLIP.
 
@@ -146,6 +178,8 @@ LOCALIZER=/path/to/localizer.pth POLICY=/path/to/policy.pth \
 ```
 
 Run the fast tests with `python -m pytest tests`.
+
+<a id="citation"></a>
 
 ## Citation
 

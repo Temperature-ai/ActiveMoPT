@@ -1,8 +1,41 @@
-# ActiveMoPT
+<p align="center"><strong>ICLR 2027</strong></p>
 
-论文《Towards Active Cross-View Object Geo-Localization》的官方实现。
+<h1 align="center">ActiveMoPT</h1>
 
-[English](README.md) · [数据格式](DATA.md) · [训练细节](training/README.md)
+<h3 align="center">Towards Active Cross-View Object Geo-Localization</h3>
+
+<p align="center">
+  <a href="mailto:yaoshunyu306@gmail.com">Shunyu Yao</a><sup>*</sup> &nbsp;·&nbsp;
+  <a href="mailto:zhangxh2023@zju.edu.cn">Xiaohan Zhang</a><sup>*,†</sup> &nbsp;·&nbsp;
+  Zhuoran Yang &nbsp;·&nbsp; Haoqi Lai<br>
+  Qi Ming &nbsp;·&nbsp; Xiaoxi Hu &nbsp;·&nbsp; Hui-Liang Shen &nbsp;·&nbsp;
+  <a href="mailto:cao_siyuan@zju.edu.cn">Si-Yuan Cao</a><sup>‡</sup>
+</p>
+
+<p align="center">
+  Zhejiang University &nbsp;·&nbsp; Beijing University of Technology &nbsp;·&nbsp; Tsinghua University
+</p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2609.19662"><img src="docs/figures/badge-arxiv.svg" alt="arXiv" height="32"></a>
+  <a href="https://github.com/Temperature-ai/ActiveMoPT"><img src="docs/figures/badge-code.svg" alt="Code" height="32"></a>
+  <a href="https://drive.google.com/drive/folders/1BGt-wQPR_OsY0eUjCqDDrU5_-OTbqI4L?usp=sharing"><img src="docs/figures/badge-dataset.svg" alt="Dataset" height="32"></a>
+  <a href="#citation"><img src="docs/figures/badge-bibtex.svg" alt="BibTeX" height="32"></a>
+</p>
+
+<p align="center">
+  <sub><sup>*</sup> 共同一作 &nbsp;·&nbsp; <sup>†</sup> 项目负责人 &nbsp;·&nbsp; <sup>‡</sup> 通讯作者</sub>
+</p>
+
+<p align="center">
+  <a href="README.md">English</a> &nbsp;·&nbsp; <a href="DATA.md">数据格式</a> &nbsp;·&nbsp; <a href="training/README.md">训练细节</a>
+</p>
+
+<p align="center">
+  <img src="docs/figures/teaser.png" alt="ActiveGeo: sequential viewpoint acquisition and satellite-image object localization" width="100%">
+</p>
+
+<p align="center"><em>逐步获取有效视角，自主决定何时停止观测，完成目标在卫星图中的定位。</em></p>
 
 ## 1. 安装环境
 
@@ -35,12 +68,12 @@ pip install -r requirements.txt
 
 ## 2. 准备数据和权重
 
-[Google Drive 下载入口（占位）](https://drive.google.com/drive/folders/REPLACE_WITH_RELEASE_FOLDER_ID)。
+ActiveGeo-858 标注与初始化权重：[Google Drive 下载](https://drive.google.com/drive/folders/1BGt-wQPR_OsY0eUjCqDDrU5_-OTbqI4L?usp=sharing)。
 
-从下载目录准备以下资源：
+准备以下资源：
 
 - **MoP-UAV：** 包含 `train_MoP.npy`、`test_MoP.npy` 和对应图像的数据集目录。
-- **ActiveGeo-858：** 解压 `ActiveGeo-858-v1.0-annotations.zip`，按照数据集 README，使用 GeoText-1652 图像包恢复图像。
+- **ActiveGeo-858：** 从发布目录直接下载标注文件和图像恢复脚本，按照数据集 README，使用 GeoText-1652 图像包恢复图像。
 - **初始化权重：** `init.pth`，使用 `checkpoints/SHA256SUMS.txt` 校验。
 - **预训练骨干网络：** DINOv2-Base 模型目录，以及 OpenAI CLIP 的 `ViT-L-14.pt`。
 
@@ -146,3 +179,18 @@ LOCALIZER=/path/to/localizer.pth POLICY=/path/to/policy.pth \
 ```
 
 快速测试命令为 `python -m pytest tests`。
+
+<a id="citation"></a>
+
+## 引用
+
+如果我们的工作、代码或数据集对你的研究有帮助，请引用我们的论文。
+
+```bibtex
+@inproceedings{yao2027activegeo,
+  title={Towards Active Cross-View Object Geo-Localization},
+  author={Yao, Shunyu and Zhang, Xiaohan and Yang, Zhuoran and Lai, Haoqi and Ming, Qi and Hu, Xiaoxi and Shen, Hui-Liang and Cao, Si-Yuan},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
+}
+```

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="177" height="32" viewBox="0 0 177 32" role="img" aria-label="ActiveGeo-858">
+  <title>ActiveGeo-858</title>
+  <defs><clipPath id="rounded"><rect width="177" height="32" rx="4"/></clipPath></defs>
+  <g clip-path="url(#rounded)"><rect width="177" height="32" fill="#E8BE70"/><rect width="34" height="32" fill="#143B36"/><path d="M9 10h16v15H9zM11 7h12m-6 5v8m-3-3l3 3 3-3" fill="none" stroke="white" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="105.5" y="21" text-anchor="middle" fill="#143B36" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">ActiveGeo-858</text>
+</svg>

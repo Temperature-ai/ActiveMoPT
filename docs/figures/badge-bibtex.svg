@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="124" height="32" viewBox="0 0 124 32" role="img" aria-label="BibTeX">
+  <title>BibTeX</title>
+  <defs><clipPath id="rounded"><rect width="124" height="32" rx="4"/></clipPath></defs>
+  <g clip-path="url(#rounded)"><rect width="124" height="32" fill="#E8BE70"/><rect width="34" height="32" fill="#143B36"/><path d="M8 11h7v7h-4c0 3-1 4-3 5v-3c1-1 1-2 1-2H8zm11 0h7v7h-4c0 3-1 4-3 5v-3c1-1 1-2 1-2h-1z" fill="white"/></g>
+  <text x="79.0" y="21" text-anchor="middle" fill="#143B36" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">BibTeX</text>
+</svg>
