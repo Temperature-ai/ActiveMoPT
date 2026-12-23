@@ -5,15 +5,19 @@
 <h3 align="center">Towards Active Cross-View Object Geo-Localization</h3>
 
 <p align="center">
-  <a href="mailto:yaoshunyu306@gmail.com">Shunyu Yao</a><sup>*</sup> &nbsp;·&nbsp;
-  <a href="mailto:zhangxh2023@zju.edu.cn">Xiaohan Zhang</a><sup>*,†</sup> &nbsp;·&nbsp;
-  Zhuoran Yang &nbsp;·&nbsp; Haoqi Lai<br>
-  Qi Ming &nbsp;·&nbsp; Xiaoxi Hu &nbsp;·&nbsp; Hui-Liang Shen &nbsp;·&nbsp;
-  <a href="mailto:cao_siyuan@zju.edu.cn">Si-Yuan Cao</a><sup>‡</sup>
+  <a href="mailto:yaoshunyu306@gmail.com">Shunyu Yao</a><sup>1,*</sup> &nbsp;·&nbsp;
+  <a href="mailto:zhangxh2023@zju.edu.cn">Xiaohan Zhang</a><sup>1,*,†</sup> &nbsp;·&nbsp;
+  Zhuoran Yang<sup>1</sup> &nbsp;·&nbsp; Haoqi Lai<sup>1</sup><br>
+  Qi Ming<sup>2</sup> &nbsp;·&nbsp; Xiaoxi Hu<sup>3</sup> &nbsp;·&nbsp; Hui-Liang Shen<sup>1</sup> &nbsp;·&nbsp;
+  <a href="mailto:cao_siyuan@zju.edu.cn">Si-Yuan Cao</a><sup>4,5,‡</sup>
 </p>
 
 <p align="center">
-  Zhejiang University &nbsp;·&nbsp; Beijing University of Technology &nbsp;·&nbsp; Tsinghua University
+  <sup>1</sup> College of Information Science and Electronic Engineering, Zhejiang University<br>
+  <sup>2</sup> College of Computer Science, Beijing University of Technology<br>
+  <sup>3</sup> State Key Laboratory of Intelligent Green Vehicle and Mobility, Tsinghua University<br>
+  <sup>4</sup> Ningbo Global Innovation Center, Zhejiang University<br>
+  <sup>5</sup> Jinhua Institute of Zhejiang University
 </p>
 
 <p align="center">

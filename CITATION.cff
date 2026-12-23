@@ -1,0 +1,62 @@
+cff-version: 1.2.0
+message: If you use ActiveMoPT or ActiveGeo-858, please cite the paper below.
+type: software
+title: ActiveMoPT
+authors:
+- family-names: Yao
+  given-names: Shunyu
+  affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+- family-names: Zhang
+  given-names: Xiaohan
+  affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+- family-names: Yang
+  given-names: Zhuoran
+  affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+- family-names: Lai
+  given-names: Haoqi
+  affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+- family-names: Ming
+  given-names: Qi
+  affiliation: College of Computer Science, Beijing University of Technology
+- family-names: Hu
+  given-names: Xiaoxi
+  affiliation: State Key Laboratory of Intelligent Green Vehicle and Mobility, Tsinghua University
+- family-names: Shen
+  given-names: Hui-Liang
+  affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+- family-names: Cao
+  given-names: Si-Yuan
+  affiliation: Ningbo Global Innovation Center, Zhejiang University; Jinhua Institute of Zhejiang University
+repository-code: https://github.com/Temperature-ai/ActiveMoPT
+url: https://github.com/Temperature-ai/ActiveMoPT
+preferred-citation:
+  type: conference-paper
+  title: Towards Active Cross-View Object Geo-Localization
+  authors:
+  - family-names: Yao
+    given-names: Shunyu
+    affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+  - family-names: Zhang
+    given-names: Xiaohan
+    affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+  - family-names: Yang
+    given-names: Zhuoran
+    affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+  - family-names: Lai
+    given-names: Haoqi
+    affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+  - family-names: Ming
+    given-names: Qi
+    affiliation: College of Computer Science, Beijing University of Technology
+  - family-names: Hu
+    given-names: Xiaoxi
+    affiliation: State Key Laboratory of Intelligent Green Vehicle and Mobility, Tsinghua University
+  - family-names: Shen
+    given-names: Hui-Liang
+    affiliation: College of Information Science and Electronic Engineering, Zhejiang University
+  - family-names: Cao
+    given-names: Si-Yuan
+    affiliation: Ningbo Global Innovation Center, Zhejiang University; Jinhua Institute of Zhejiang University
+  collection-title: International Conference on Learning Representations (ICLR)
+  year: 2027
+  url: https://arxiv.org/abs/2609.19662
