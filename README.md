@@ -1,6 +1,6 @@
 # ActiveMoPT
 
-Official implementation of *Towards Active Cross-View Object Geo-Localization*.
+Official implementation of **Towards Active Cross-View Object Geo-Localization (ICLR 2027)** [Paper](https://arxiv.org/abs/2609.19662).
 
 [中文说明](README_zh.md) · [Dataset format](DATA.md) · [Training details](training/README.md)
 
@@ -35,6 +35,7 @@ The versions used in our experiments are listed below.
 ## 2. Data and weights
 
 [Google Drive downloads (placeholder)](https://drive.google.com/drive/folders/REPLACE_WITH_RELEASE_FOLDER_ID).
+We are currently uploading the datasets to Google Drive and expect to complete the upload by the end of this week. The download links will be updated in the repository as soon as they are ready.
 
 Prepare the following resources from the download folder:
 
