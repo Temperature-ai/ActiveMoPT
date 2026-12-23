@@ -145,3 +145,16 @@ LOCALIZER=/path/to/localizer.pth POLICY=/path/to/policy.pth \
 ```
 
 Run the fast tests with `python -m pytest tests`.
+
+## Citation
+
+If you find our work, code, or dataset useful for your research, please consider citing our paper.
+
+```bibtex
+@inproceedings{yao2027activegeo,
+  title={Towards Active Cross-View Object Geo-Localization},
+  author={Yao, Shunyu and Zhang, Xiaohan and Yang, Zhuoran and Lai, Haoqi and Ming, Qi and Hu, Xiaoxi and Shen, Hui-Liang and Cao, Si-Yuan},
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027}
+}
+```
